@@ -15,7 +15,7 @@ public class ProyectoGitJava {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        System.out.println("Cambio en main");
+        System.out.println("Hola mundo con Git en NetBeans!");
     }
     
 }
